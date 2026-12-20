@@ -41,6 +41,89 @@ Local --> Github
 
 
 
+# Test-Repo
+
+
+git initionalizing
+
+git init
+
+git commit -message "amarkii koobaad"
+
+git branch -M main
+
+
+git branch --> all branches
+
+git status --> trakhed / untracked files.
+
+Remotting or connecting
+
+
+
+step 1
+git init
+
+step 2
+git add file name
+
+step 3
+
+git commit -m ""
+
+step 4
+git branch -M main
+
+step 5
+ remotting
+
+ git remote add origin + url
+
+ step 6
+
+ git push -u origin main
+
+
+shortcut
+--------
+
+copy +past  when new repository
+
+2. git add . to track all files
+git commit -m ""
+git push
+
+3. 
+git commit -am "third commit"
+git push
+
+
+
+
+
+Branches
+--------
+
+git branch -M main
+
+add NEW branch
+-------------
+
+git checkout -b <brnach name>
+
+Branch List
+----------
+
+git branch
+
+
+changing Branch to another branch
+
+git checkout <brnach name>
+
+
+main + master
+
 
 
 
