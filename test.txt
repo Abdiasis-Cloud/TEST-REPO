@@ -1,0 +1,62 @@
+git & github
+------------
+
+
+Git :- version 
+transmiter
+
+code from local computer to github
+
+Github :- Account 
+
+
+Take data github to local computer.
+
+git clone <url>
+
+
+Take data github to local computer.
+step 1
+-----
+make folder or directory or repository.
+
+
+
+
+New lesson
+----------
+
+Data local computer to github.
+
+
+
+
+
+
+
+
+
+Local --> Github
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
