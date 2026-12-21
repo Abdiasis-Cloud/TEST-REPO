@@ -128,7 +128,16 @@ main + master
 
 
 
+Group 
+-----
 
+sub branch --> default
+
+master --> main
+
+merge = adding data
+
+git staging
 
 
 
